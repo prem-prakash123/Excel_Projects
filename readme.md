@@ -1,4 +1,5 @@
 # NovaMart India — FY 2025–26 Executive MIS & Logistics Profitability Dashboard
+Assets/novamart_executive_dashboard.png.png
 
 An end-to-end Microsoft Excel & Power Query MIS portfolio project transforming two uncleaned half-year ERP order dumps (`525` raw rows) into an automated, slicer-driven executive dashboard tracking omnichannel revenue, net operating profit, courier SLA compliance, and RTO losses across 8 Indian hubs.
 
